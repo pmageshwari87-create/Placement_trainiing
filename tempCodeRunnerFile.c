@@ -1,0 +1,2 @@
+
+    struct student s1;
